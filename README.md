@@ -21,7 +21,6 @@ This project is designed to be:
 
 * ✅ Beginner-friendly
 * ✅ Cost-aware (Gemini free tier)
-* ✅ Modular and interview-ready
 
 ---
 
@@ -109,7 +108,7 @@ pip install -r requirements.txt
 Create a `.env` file in the root directory:
 
 ```ini
-GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
 ```
 
 Create API key from:
