@@ -54,7 +54,7 @@ Final Answer (+ Sources if grounded)
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/Sharifa26/QA-rag-bot.git
+git clone [https://github.com/Sharifa26/QA-rag-bot.git](https://github.com/Sharifa26/llm-rag-bot.git)
 cd QA-rag-bot
 ```
 
