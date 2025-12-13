@@ -16,7 +16,7 @@ def crawl(data: dict):
     processAllPages()
     chunkAllPages()
     buildFaissIndex()
-    return {"status": "Indexed stored successfully 🔥"}
+    return {"status": "success", "message": "Crawling and indexing completed successfully. 🔥"}
 
 
 
