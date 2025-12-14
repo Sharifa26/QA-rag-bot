@@ -7,6 +7,7 @@ model = SentenceTransformer("all-MiniLM-L6-v2")
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHUNKS_DIR = os.path.join(BASE_DIR, "data", "chunks")
 
+#  BUILD FAISS INDEX
 def buildFaissIndex():
     store = FaissStore(dim=384)
 
